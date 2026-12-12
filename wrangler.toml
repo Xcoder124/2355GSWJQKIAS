@@ -1,0 +1,12 @@
+name = "eboto-auth-storage-bench"
+main = "worker.mjs"
+compatibility_date = "2026-01-01"
+[vars]
+RTDB_BENCH_URL = "https://adesportstorres-v2-default-rtdb.asia-southeast1.firebasedatabase.app"
+CONFIRM_ISOLATED_TEST = "yes"
+[[durable_objects.bindings]]
+name = "BENCH_STATE"
+class_name = "BenchState"
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["BenchState"]

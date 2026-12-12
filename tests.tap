@@ -1,0 +1,88 @@
+TAP version 13
+# Subtest: memory workload 50
+ok 1 - memory workload 50
+  ---
+  duration_ms: 9.018602
+  type: 'test'
+  ...
+# Subtest: memory workload 100
+ok 2 - memory workload 100
+  ---
+  duration_ms: 6.826374
+  type: 'test'
+  ...
+# Subtest: memory workload 1000
+ok 3 - memory workload 1000
+  ---
+  duration_ms: 30.956292
+  type: 'test'
+  ...
+# Subtest: lock expires
+ok 4 - lock expires
+  ---
+  duration_ms: 0.167196
+  type: 'test'
+  ...
+# Subtest: locked success denied
+ok 5 - locked success denied
+  ---
+  duration_ms: 0.075772
+  type: 'test'
+  ...
+# Subtest: storage failure rejects
+ok 6 - storage failure rejects
+  ---
+  duration_ms: 0.337668
+  type: 'test'
+  ...
+# Subtest: missing etag rejects
+ok 7 - missing etag rejects
+  ---
+  duration_ms: 0.109702
+  type: 'test'
+  ...
+# Subtest: DO adapter equivalent policy (serialized mock)
+ok 8 - DO adapter equivalent policy (serialized mock)
+  ---
+  duration_ms: 49.563476
+  type: 'test'
+  ...
+# Subtest: unauthorized rejected
+ok 9 - unauthorized rejected
+  ---
+  duration_ms: 1.100311
+  type: 'test'
+  ...
+# Subtest: wrong database rejected
+ok 10 - wrong database rejected
+  ---
+  duration_ms: 0.659411
+  type: 'test'
+  ...
+# Subtest: oversized workload rejected
+ok 11 - oversized workload rejected
+  ---
+  duration_ms: 0.460939
+  type: 'test'
+  ...
+# Subtest: missing RTDB token rejected
+ok 12 - missing RTDB token rejected
+  ---
+  duration_ms: 0.340552
+  type: 'test'
+  ...
+# Subtest: REST protocol conflict and retry
+ok 13 - REST protocol conflict and retry
+  ---
+  duration_ms: 11.329735
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 176.983122
